@@ -82,7 +82,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   };
 
   # Matching client/helper stamps; build_id() requires a full commit SHA.
-  buildCommit = "3d86e43b075adeba2193ec5c22ac92f55afd82e6";
+  buildCommit = "rust-v0.172.0";
 
   sourceRoot = "${finalAttrs.src.name}/codex-rs";
 
